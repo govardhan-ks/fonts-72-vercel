@@ -1,0 +1,9 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/fonts/(.*)",
+      "destination": "/fonts/$1"
+    }
+  ]
+}
